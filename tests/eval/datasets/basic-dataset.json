@@ -1,0 +1,18 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "greeting_capabilities",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Olá! O que você consegue fazer no Blender e como eu devo te mandar minhas referências?"}]
+      }
+    },
+    {
+      "eval_case_id": "voxel_character_build",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Modele um personagem voxel estilizado simples (um cavaleiro em A-pose com elmo cinza e capa azul) dentro de uma coleção chamada Knight_Model no Blender, sem apagar outros objetos da cena."}]
+      }
+    }
+  ]
+}
